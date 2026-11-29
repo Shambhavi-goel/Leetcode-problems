@@ -5,7 +5,7 @@
     "name": "Greedy",
     "tagId": "17"
   },
-  "updatedAt": "2026-11-27T07:43:13.259Z",
+  "updatedAt": "2026-11-29T15:16:28.259Z",
   "problems": [
     {
       "frontendId": "11",
@@ -284,6 +284,26 @@
           "path": "3946-maximum-number-of-items-from-sale-i/3946-maximum-number-of-items-from-sale-i.cpp",
           "sha": "3c167d87b731aca17342f586f2d4add6a42b07a3",
           "lastSyncedAt": "2026-11-27T07:43:13.259Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3947",
+      "title": "Maximum Number of Items From Sale II",
+      "slug": "maximum-number-of-items-from-sale-ii",
+      "problemName": "3947-maximum-number-of-items-from-sale-ii",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/maximum-number-of-items-from-sale-ii/",
+      "folderPath": "3947-maximum-number-of-items-from-sale-ii/",
+      "readmePath": "3947-maximum-number-of-items-from-sale-ii/README.md",
+      "solutions": [
+        {
+          "language": "C++",
+          "extension": ".cpp",
+          "filename": "3947-maximum-number-of-items-from-sale-ii.cpp",
+          "path": "3947-maximum-number-of-items-from-sale-ii/3947-maximum-number-of-items-from-sale-ii.cpp",
+          "sha": "02bb48593b384f6227189df56354f7dc1057f483",
+          "lastSyncedAt": "2026-11-29T15:16:28.259Z"
         }
       ]
     }
