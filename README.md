@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 211 | 145 | 52 | 14 |
+| 212 | 145 | 53 | 14 |
 
 ## Activity
 
@@ -28,31 +28,31 @@ Contains topicwise list of solved problems.
 | 2026-11-27 | 2 |
 | 2026-11-29 | 2 |
 | 2026-11-30 | 1 |
-| 2027-01-01 | 1 |
+| 2027-01-01 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 149 | 71% |
+| Array | 150 | 71% |
 | Hash Table | 55 | 26% |
 | Math | 43 | 20% |
 | String | 42 | 20% |
 | Sorting | 38 | 18% |
 | Counting | 26 | 12% |
 | Two Pointers | 19 | 9% |
-| Dynamic Programming | 18 | 9% |
+| Dynamic Programming | 18 | 8% |
+| Binary Search | 15 | 7% |
 | Greedy | 15 | 7% |
-| Binary Search | 14 | 7% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 136 |
+| [Array](Topics/array/) | 137 |
 | [Backtracking](Topics/backtracking/) | 2 |
 | [Binary Indexed Tree](Topics/binary-indexed-tree/) | 3 |
-| [Binary Search](Topics/binary-search/) | 13 |
+| [Binary Search](Topics/binary-search/) | 14 |
 | [Binary Search Tree](Topics/binary-search-tree/) | 1 |
 | [Binary Tree](Topics/binary-tree/) | 2 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 6 |
